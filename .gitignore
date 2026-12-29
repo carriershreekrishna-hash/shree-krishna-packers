@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+server/node_modules/
+
+# Environment secrets – NEVER commit
+server/.env
+.env
+
+# Logs
+server/server-log.txt
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
